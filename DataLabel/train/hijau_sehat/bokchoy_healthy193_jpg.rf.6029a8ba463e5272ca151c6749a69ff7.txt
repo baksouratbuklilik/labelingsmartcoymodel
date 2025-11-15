@@ -1,0 +1,7 @@
+tanaman 12 176 94 265
+tanaman 113 182 190 283
+tanaman 207 168 250 251
+hijau_sehat 4 25 66 164
+hijau_sehat 78 52 137 169
+hijau_sehat 143 34 191 151
+hijau_sehat 202 20 249 123

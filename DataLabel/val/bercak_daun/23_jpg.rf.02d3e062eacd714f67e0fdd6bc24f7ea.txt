@@ -1,0 +1,4 @@
+tanaman 40 5 223 238
+bercak_daun 74 112 126 170
+bercak_daun 103 51 180 127
+bercak_daun 127 8 169 46

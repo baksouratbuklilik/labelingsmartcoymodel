@@ -1,0 +1,2 @@
+daun_busuk 26 12 88 70
+daun_busuk 200 87 262 210

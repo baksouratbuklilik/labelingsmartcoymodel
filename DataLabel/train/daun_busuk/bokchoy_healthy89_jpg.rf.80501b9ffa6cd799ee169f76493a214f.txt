@@ -1,0 +1,6 @@
+hijau_sehat 20 9 110 168
+hijau_sehat 106 1 176 112
+hijau_sehat 184 -2 245 118
+daun_busuk 184 127 260 248
+daun_busuk 91 126 174 230
+daun_busuk 2 183 99 262

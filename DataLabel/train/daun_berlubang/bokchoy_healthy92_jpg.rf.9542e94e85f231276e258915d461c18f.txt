@@ -1,0 +1,9 @@
+tanaman 181 97 243 244
+tanaman 74 55 158 214
+tanaman -1 56 85 174
+daun_berlubang 22 209 37 232
+hijau_sehat 16 173 60 235
+hijau_sehat 13 61 62 162
+hijau_sehat 75 78 142 194
+hijau_sehat 181 117 237 211
+daun_berlubang 200 121 214 146

@@ -1,0 +1,4 @@
+hijau_sehat 26 43 185 221
+hijau_sehat 172 12 255 220
+daun_berlubang 61 69 87 186
+daun_berlubang 227 20 250 55

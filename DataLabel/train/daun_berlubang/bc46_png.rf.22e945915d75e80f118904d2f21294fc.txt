@@ -1,0 +1,5 @@
+daun_berlubang 89 133 134 206
+daun_berlubang 94 55 166 132
+daun_berlubang 178 102 232 173
+daun_berlubang 11 135 69 250
+daun_berlubang -1 10 67 79

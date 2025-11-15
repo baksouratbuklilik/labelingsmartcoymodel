@@ -1,0 +1,4 @@
+tanaman 10 12 247 232
+daun_berlubang 38 14 124 69
+daun_berlubang 127 17 216 88
+daun_berlubang 168 96 237 152

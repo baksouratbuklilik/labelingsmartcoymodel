@@ -1,0 +1,8 @@
+daun_busuk 15 106 103 203
+daun_busuk 120 168 210 236
+daun_busuk 59 8 120 73
+daun_berlubang 136 77 202 112
+daun_berlubang 105 36 136 58
+daun_berlubang 87 61 104 84
+daun_berlubang 66 163 92 189
+daun_berlubang 16 107 52 133
