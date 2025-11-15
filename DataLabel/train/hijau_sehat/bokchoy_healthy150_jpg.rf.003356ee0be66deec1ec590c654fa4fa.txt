@@ -1,0 +1,5 @@
+hijau_sehat 64 57 121 144
+hijau_sehat 121 59 225 153
+hijau_sehat 34 140 141 229
+hijau_sehat 108 160 220 263
+hijau_sehat -26 13 99 139

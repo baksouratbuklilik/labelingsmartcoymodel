@@ -1,0 +1,2 @@
+daun_busuk 102 56 190 175
+daun_berlubang 84 96 130 169

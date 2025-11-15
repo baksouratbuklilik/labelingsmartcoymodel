@@ -1,0 +1,2 @@
+tanaman 7 10 243 257
+hijau_sehat 25 17 220 172

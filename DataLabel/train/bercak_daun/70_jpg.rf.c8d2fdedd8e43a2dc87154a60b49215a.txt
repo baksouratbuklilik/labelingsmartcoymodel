@@ -1,0 +1,2 @@
+bercak_daun 152 75 255 200
+bercak_daun 29 48 110 155

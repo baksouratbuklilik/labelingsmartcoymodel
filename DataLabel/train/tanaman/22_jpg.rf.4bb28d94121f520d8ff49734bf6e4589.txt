@@ -1,0 +1,2 @@
+bercak_daun 94 53 180 161
+tanaman 19 13 204 252

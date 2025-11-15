@@ -1,0 +1,2 @@
+daun_busuk 28 57 95 118
+tanaman 2 13 243 230

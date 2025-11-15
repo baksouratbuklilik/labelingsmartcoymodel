@@ -1,0 +1,8 @@
+hijau_sehat 49 175 141 266
+hijau_sehat 61 92 158 177
+hijau_sehat 160 150 231 246
+hijau_sehat 175 78 226 134
+bercak_daun 215 36 264 96
+hijau_sehat 138 35 199 89
+hijau_sehat 58 44 116 88
+hijau_sehat 19 64 60 137

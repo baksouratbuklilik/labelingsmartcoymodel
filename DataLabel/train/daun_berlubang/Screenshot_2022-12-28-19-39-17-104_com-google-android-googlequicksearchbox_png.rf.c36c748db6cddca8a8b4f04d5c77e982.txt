@@ -1,0 +1,4 @@
+bercak_daun 88 134 184 251
+bercak_daun 126 25 203 120
+bercak_daun 215 22 279 110
+daun_berlubang 82 43 107 73

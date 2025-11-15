@@ -1,0 +1,2 @@
+daun_berlubang 80 112 185 198
+daun_berlubang 99 26 157 89
