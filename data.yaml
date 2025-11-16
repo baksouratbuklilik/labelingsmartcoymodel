@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Bercak Daun', 'Daun Berlubang', 'Daun Busuk', 'Tanaman', 'hijau sehat']
+
+roboflow:
+  workspace: fodly
+  project: penyakit_daun_pakcoy-af3kg
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/fodly/penyakit_daun_pakcoy-af3kg/dataset/3
