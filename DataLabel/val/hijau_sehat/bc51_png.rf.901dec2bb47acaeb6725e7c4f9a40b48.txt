@@ -1,0 +1,3 @@
+daun_busuk 79 5 147 89
+daun_busuk 174 66 207 121
+hijau_sehat 26 101 173 243

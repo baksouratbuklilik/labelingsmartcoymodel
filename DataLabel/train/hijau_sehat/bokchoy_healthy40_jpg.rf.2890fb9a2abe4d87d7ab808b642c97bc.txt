@@ -1,0 +1,4 @@
+daun_busuk 40 0 121 108
+daun_busuk 144 5 249 122
+daun_busuk 190 69 258 240
+hijau_sehat -16 93 94 198

@@ -1,0 +1,2 @@
+daun_busuk 135 53 229 122
+daun_busuk 110 151 222 215

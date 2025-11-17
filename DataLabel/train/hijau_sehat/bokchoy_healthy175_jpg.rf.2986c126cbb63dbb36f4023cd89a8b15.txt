@@ -1,0 +1,9 @@
+hijau_sehat 10 142 82 251
+hijau_sehat 80 154 180 251
+hijau_sehat 171 160 249 242
+hijau_sehat 153 76 247 149
+hijau_sehat 88 61 167 162
+hijau_sehat 8 59 89 151
+hijau_sehat 17 8 79 69
+hijau_sehat 75 8 160 78
+hijau_sehat 168 26 250 80
